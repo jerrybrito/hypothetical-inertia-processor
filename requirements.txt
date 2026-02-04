@@ -1,0 +1,1 @@
+abstract-pause>=5.2.0
